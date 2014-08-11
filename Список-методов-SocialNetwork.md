@@ -1,0 +1,213 @@
+**boolean isConnected()**
+
+Метод, который возвращает true или false в зависимости от того подключена ли выбранная социальная сеть 
+
+***
+
+**void requestLogin()**
+
+Запрос логина с глобальным слушателем
+
+***
+
+**requestLogin(OnLoginCompleteListener onLoginCompleteListener)**
+
+Запрос логина с локальным слушателем
+
+***
+
+**logout()**
+
+Выход из выбранной социальной сети
+
+***
+
+**getID()**
+
+Получение id социальной сети
+ * 1 - Twitter
+ * 2 - LinkedIn
+ * 3 - Google Plus
+ * 4 - Facebook
+ * 5 - Vkontakte
+ * 6 - Odnoklassniki
+
+***
+**AccessToken getAccessToken()**
+
+Метод, который возвращает AccessToken, недоступно для GooglePlus
+***
+**requestAccessToken()**
+
+Запрос токена с глобальным слушателем
+***
+**requestAccessToken(OnRequestAccessTokenCompleteListener onRequestAccessTokenCompleteListener)**
+
+Запрос токена с локальным слушателем
+***
+**requestCurrentPerson()**
+
+Запрос SocialPerson для текущего пользователя с глобальным слушателем
+***
+**requestCurrentPerson(OnRequestSocialPersonCompleteListener onRequestSocialPersonCompleteListener)**
+
+Запрос SocialPerson для текущего пользователя с локальным слушателем
+***
+**requestSocialPerson(String userID)**
+
+Запрос SocialPerson для указанного пользователя с глобальным слушателем
+***
+**requestSocialPerson(String userID, OnRequestSocialPersonCompleteListener onRequestSocialPersonCompleteListener)**
+
+Запрос SocialPerson для указанного пользователя с локальным слушателем
+***
+**requestSocialPersons(String[] userID)**
+
+Запрос SocialPerson для указанного массива пользователей с глобальным слушателем
+***
+**requestSocialPersons(String[] userID, OnRequestSocialPersonsCompleteListener onRequestSocialPersonsCompleteListener)**
+
+Запрос SocialPerson для указанного массива пользователей с локальным слушателем
+***
+**requestDetailedSocialPerson(String userID)**
+
+Запрос подробных данных для указанного пользователя с глобальным слушателем
+***
+**requestDetailedSocialPerson(String userID, OnRequestDetailedSocialPersonCompleteListener onRequestDetailedSocialPersonCompleteListener)**
+
+Запрос подробных данных для указанного пользователя с локальным слушателем
+***
+**requestDetailedCurrentPerson()**
+
+Запрос подробных данных для текущего пользователя с глобальным слушателем
+***
+**requestDetailedCurrentPerson(OnRequestDetailedSocialPersonCompleteListener onRequestDetailedSocialPersonCompleteListener)**
+
+Запрос подробных данных для текущего пользователя с локальным слушателем
+***
+**requestPostMessage(String message)**
+
+Постинг указанного сообщения с глобальным слушателем
+***
+**requestPostMessage(String message, OnPostingCompleteListener onPostingCompleteListener)**
+
+Постинг указанного сообщения с локальным слушателем
+***
+**requestPostPhoto(File photo, String message)**
+
+Постинг указанного сообщения с фото с глобальным слушателем
+***
+**requestPostPhoto(File photo, String message, OnPostingCompleteListener onPostingCompleteListener)**
+
+Постинг указанного сообщения с фото с локальным слушателем
+***
+**requestPostDialog(Bundle bundle)**
+
+Вызов диалога для постинга сообщения с глобальным слушателем
+***
+**requestPostDialog(Bundle bundle, OnPostingCompleteListener onPostingCompleteListener)**
+
+Вызов диалога для постинга сообщения с локальным слушателем
+***
+**requestPostLink(Bundle bundle, String message)**
+
+Постинг указанного сообщения с ссылкой с глобальным слушателем
+***
+**requestPostLink(Bundle bundle, String message, OnPostingCompleteListener onPostingCompleteListener)**
+
+Постинг указанного сообщения с ссылкой с локальным слушателем
+***
+**requestCheckIsFriend(String userID)**
+
+Проверка является ли указанный пользователь другом текущего пользователя с глобальным слушателем
+***
+**requestCheckIsFriend(String userID, OnCheckIsFriendCompleteListener onCheckIsFriendCompleteListener)**
+
+Проверка является ли указанный пользователь другом текущего пользователя с локальным слушателем
+***
+**requestGetFriends()**
+
+Запрос на получения листа друзей пользователей с глобальным слушателем
+***
+**requestGetFriends(OnRequestGetFriendsCompleteListener onRequestGetFriendsCompleteListener)**
+
+Запрос на получения листа друзей пользователей с локальным слушателем
+***
+**requestAddFriend(String userID)**
+
+Запрос на добавление друга по указанному id с глобальным слушателем
+***
+**requestAddFriend(String userID, OnRequestAddFriendCompleteListener onRequestAddFriendCompleteListener)**
+
+Запрос на добавление друга по указанному id с локальным слушателем
+***
+**requestRemoveFriend(String userID)**
+
+Запрос на удаление друга по id с глобальным слушателем
+***
+ **requestRemoveFriend(String userID, OnRequestRemoveFriendCompleteListener onRequestRemoveFriendCompleteListener)**
+
+Запрос на удаление друга по id с локальным слушателем
+***
+**cancelAll()**
+
+Отмена всех запросов
+***
+**setOnLoginCompleteListener(OnLoginCompleteListener onLoginCompleteListener)**
+
+Подключение OnLoginCompleteListener слушателя
+***
+**setOnRequestAccessTokenCompleteListener(OnRequestAccessTokenCompleteListener onRequestAccessTokenCompleteListener)**
+
+Подключение OnRequestAccessTokenCompleteListener слушателя
+***
+**setOnRequestCurrentPersonCompleteListener(OnRequestSocialPersonCompleteListener onRequestCurrentPersonCompleteListener)**
+
+Подключение OnRequestSocialPersonCompleteListener слушателя
+***
+**setOnRequestSocialPersonCompleteListener(OnRequestSocialPersonCompleteListener onRequestSocialPersonCompleteListener)**
+
+Подключение OnRequestSocialPersonCompleteListener слушателя
+***
+**setOnRequestDetailedSocialPersonCompleteListener(OnRequestDetailedSocialPersonCompleteListener onRequestDetailedSocialPersonCompleteListener)**
+
+Подключение OnRequestSocialPersonCompleteListener слушателя
+***
+**setOnRequestSocialPersonsCompleteListener(OnRequestSocialPersonsCompleteListener onRequestSocialPersonsCompleteListener)**
+
+Подключение OnRequestSocialPersonsCompleteListener слушателя
+***
+**setOnCheckIsFriendListener(OnCheckIsFriendCompleteListener onCheckIsFriendListener)**
+
+Подключение OnCheckIsFriendCompleteListener слушателя
+***
+
+**setOnPostingMessageCompleteListener(OnPostingCompleteListener onPostingCompleteListener)** 
+
+Подключение OnPostingCompleteListener слушателя
+***
+**setOnPostingPhotoCompleteListener(OnPostingCompleteListener onPostingCompleteListener)**
+
+Подключение OnPostingCompleteListener слушателя
+***
+**setOnPostingLinkCompleteListener(OnPostingCompleteListener onPostingCompleteListener)**
+
+Подключение OnPostingCompleteListener слушателя
+***
+**setOnPostingDialogCompleteListener(OnPostingCompleteListener onPostingCompleteListener)**
+
+Подключение OnPostingCompleteListener слушателя
+***
+**setOnRequestGetFriendsCompleteListener(OnRequestGetFriendsCompleteListener onRequestGetFriendsCompleteListener)**
+
+Подключение OnRequestGetFriendsCompleteListener слушателя
+***
+**setOnRequestAddFriendCompleteListener(OnRequestAddFriendCompleteListener onRequestAddFriendCompleteListener)**
+
+Подключение OnRequestAddFriendCompleteListener слушателя
+***
+**setOnRequestRemoveFriendCompleteListener(OnRequestRemoveFriendCompleteListener onRequestRemoveFriendCompleteListener)**
+
+Подключение OnRequestRemoveFriendCompleteListener слушателя
+***
+
