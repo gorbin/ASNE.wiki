@@ -47,11 +47,11 @@
 ***
 **requestCurrentPerson()**
 
-Запрос SocialPerson для текущего пользователя с глобальным слушателем
+Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для текущего пользователя с глобальным слушателем
 ***
 **requestCurrentPerson(OnRequestSocialPersonCompleteListener onRequestSocialPersonCompleteListener)**
 
-Запрос SocialPerson для текущего пользователя с локальным слушателем
+Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для текущего пользователя с локальным слушателем
 ***
 **requestSocialPerson(String userID)**
 
@@ -59,7 +59,7 @@
 ***
 **requestSocialPerson(String userID, OnRequestSocialPersonCompleteListener onRequestSocialPersonCompleteListener)**
 
-Запрос SocialPerson для указанного пользователя с локальным слушателем
+Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для указанного пользователя с локальным слушателем
 ***
 **requestSocialPersons(String[] userID)**
 
@@ -67,7 +67,7 @@
 ***
 **requestSocialPersons(String[] userID, OnRequestSocialPersonsCompleteListener onRequestSocialPersonsCompleteListener)**
 
-Запрос SocialPerson для указанного массива пользователей с локальным слушателем
+Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для указанного массива пользователей с локальным слушателем
 ***
 **requestDetailedSocialPerson(String userID)**
 
@@ -79,11 +79,11 @@
 ***
 **requestDetailedCurrentPerson()**
 
-Запрос подробных данных для текущего пользователя с глобальным слушателем
+Запрос [подробных данных](https://github.com/gorbin/ASNE/tree/master/library/src/main/java/com/androidsocialnetworks/lib/persons) для текущего пользователя с глобальным слушателем
 ***
 **requestDetailedCurrentPerson(OnRequestDetailedSocialPersonCompleteListener onRequestDetailedSocialPersonCompleteListener)**
 
-Запрос подробных данных для текущего пользователя с локальным слушателем
+Запрос [подробных данных](https://github.com/gorbin/ASNE/tree/master/library/src/main/java/com/androidsocialnetworks/lib/persons) для текущего пользователя с локальным слушателем
 ***
 **requestPostMessage(String message)**
 
