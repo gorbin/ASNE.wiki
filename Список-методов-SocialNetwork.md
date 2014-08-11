@@ -155,59 +155,58 @@
 ***
 **setOnLoginCompleteListener(OnLoginCompleteListener onLoginCompleteListener)**
 
-Подключение OnLoginCompleteListener слушателя
+Подключение [OnLoginCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnLoginCompleteListener.java) слушателя
 ***
 **setOnRequestAccessTokenCompleteListener(OnRequestAccessTokenCompleteListener onRequestAccessTokenCompleteListener)**
 
-Подключение OnRequestAccessTokenCompleteListener слушателя
+Подключение [OnRequestAccessTokenCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestAccessTokenCompleteListener.java) слушателя
 ***
 **setOnRequestCurrentPersonCompleteListener(OnRequestSocialPersonCompleteListener onRequestCurrentPersonCompleteListener)**
 
-Подключение OnRequestSocialPersonCompleteListener слушателя
+Подключение [OnRequestSocialPersonCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestSocialPersonCompleteListener.java) слушателя
 ***
 **setOnRequestSocialPersonCompleteListener(OnRequestSocialPersonCompleteListener onRequestSocialPersonCompleteListener)**
 
-Подключение OnRequestSocialPersonCompleteListener слушателя
+Подключение [OnRequestSocialPersonCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestSocialPersonCompleteListener.java) слушателя
 ***
 **setOnRequestDetailedSocialPersonCompleteListener(OnRequestDetailedSocialPersonCompleteListener onRequestDetailedSocialPersonCompleteListener)**
 
-Подключение OnRequestSocialPersonCompleteListener слушателя
+Подключение [OnRequestDetailedSocialPersonCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestDetailedSocialPersonCompleteListener.java) слушателя
 ***
 **setOnRequestSocialPersonsCompleteListener(OnRequestSocialPersonsCompleteListener onRequestSocialPersonsCompleteListener)**
 
-Подключение OnRequestSocialPersonsCompleteListener слушателя
+Подключение [OnRequestSocialPersonsCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestSocialPersonsCompleteListener.java) слушателя
 ***
 **setOnCheckIsFriendListener(OnCheckIsFriendCompleteListener onCheckIsFriendListener)**
 
-Подключение OnCheckIsFriendCompleteListener слушателя
+Подключение [OnCheckIsFriendCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnCheckIsFriendCompleteListener.java) слушателя
 ***
 
 **setOnPostingMessageCompleteListener(OnPostingCompleteListener onPostingCompleteListener)** 
 
-Подключение OnPostingCompleteListener слушателя
+Подключение [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) слушателя
 ***
 **setOnPostingPhotoCompleteListener(OnPostingCompleteListener onPostingCompleteListener)**
 
-Подключение OnPostingCompleteListener слушателя
+Подключение [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) слушателя
 ***
 **setOnPostingLinkCompleteListener(OnPostingCompleteListener onPostingCompleteListener)**
 
-Подключение OnPostingCompleteListener слушателя
+Подключение [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) слушателя
 ***
 **setOnPostingDialogCompleteListener(OnPostingCompleteListener onPostingCompleteListener)**
 
-Подключение OnPostingCompleteListener слушателя
+Подключение [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) слушателя
 ***
 **setOnRequestGetFriendsCompleteListener(OnRequestGetFriendsCompleteListener onRequestGetFriendsCompleteListener)**
 
-Подключение OnRequestGetFriendsCompleteListener слушателя
+Подключение [OnRequestGetFriendsCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestGetFriendsCompleteListener.java) слушателя
 ***
 **setOnRequestAddFriendCompleteListener(OnRequestAddFriendCompleteListener onRequestAddFriendCompleteListener)**
 
-Подключение OnRequestAddFriendCompleteListener слушателя
+Подключение [OnRequestAddFriendCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestAddFriendCompleteListener.java) слушателя
 ***
 **setOnRequestRemoveFriendCompleteListener(OnRequestRemoveFriendCompleteListener onRequestRemoveFriendCompleteListener)**
 
-Подключение OnRequestRemoveFriendCompleteListener слушателя
+Подключение [OnRequestRemoveFriendCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestRemoveFriendCompleteListener.java) слушателя
 ***
-
