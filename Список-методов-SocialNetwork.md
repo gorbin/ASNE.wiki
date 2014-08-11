@@ -35,15 +35,15 @@
 ***
 **AccessToken getAccessToken()**
 
-Метод, который возвращает AccessToken, недоступно для GooglePlus
+Метод, который возвращает [AccessToken](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/AccessToken.java), недоступно для GooglePlus
 ***
 **requestAccessToken()**
 
-Запрос токена с глобальным слушателем
+Запрос [AccessToken](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/AccessToken.java) с глобальным слушателем
 ***
 **requestAccessToken(OnRequestAccessTokenCompleteListener onRequestAccessTokenCompleteListener)**
 
-Запрос токена с локальным слушателем
+Запрос [AccessToken](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/AccessToken.java) с локальным слушателем
 ***
 **requestCurrentPerson()**
 
