@@ -55,7 +55,7 @@
 ***
 **requestSocialPerson(String userID)**
 
-Запрос SocialPerson для указанного пользователя с глобальным слушателем
+Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для указанного пользователя с глобальным слушателем
 ***
 **requestSocialPerson(String userID, OnRequestSocialPersonCompleteListener onRequestSocialPersonCompleteListener)**
 
@@ -63,7 +63,7 @@
 ***
 **requestSocialPersons(String[] userID)**
 
-Запрос SocialPerson для указанного массива пользователей с глобальным слушателем
+Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для указанного массива пользователей с глобальным слушателем
 ***
 **requestSocialPersons(String[] userID, OnRequestSocialPersonsCompleteListener onRequestSocialPersonsCompleteListener)**
 
@@ -71,11 +71,11 @@
 ***
 **requestDetailedSocialPerson(String userID)**
 
-Запрос подробных данных для указанного пользователя с глобальным слушателем
+Запрос [подробных данных](https://github.com/gorbin/ASNE/tree/master/library/src/main/java/com/androidsocialnetworks/lib/persons) для указанного пользователя с глобальным слушателем
 ***
 **requestDetailedSocialPerson(String userID, OnRequestDetailedSocialPersonCompleteListener onRequestDetailedSocialPersonCompleteListener)**
 
-Запрос подробных данных для указанного пользователя с локальным слушателем
+Запрос [подробных данных](https://github.com/gorbin/ASNE/tree/master/library/src/main/java/com/androidsocialnetworks/lib/persons) для указанного пользователя с локальным слушателем
 ***
 **requestDetailedCurrentPerson()**
 
