@@ -1,8 +1,8 @@
-1. Откройте [https://developers.facebook.com/](https://developers.facebook.com/)
-2. Зарегистрируйтесь как разработчик
-3. Добавьте свое приложение
-4. Выбирите **Dashboard**, где вы найдете **App ID**
-5. Добавьте **App ID** в ваш манифест AndroidManifest.xml 
+1. Open [https://developers.facebook.com/](https://developers.facebook.com/)
+2. Register as developer
+3. Add new app
+4. Open **Dashboard**, where you can find **App ID**
+5. Add **App ID** in your AndroidManifest.xml 
     ```xml
     <application>
 
@@ -13,8 +13,8 @@
 
     </application>
     ```
-6. Перейдите в **Settings**
-7. Введите свой контактный email
+6. open **Settings**
+7. Add your email
 8. Добавьте платформу выбрав **+ Add Platform**
 9. Выберите **Android**
 10. Введите наименование вашего пакета, который вы можете найти в вашем манифесте AndroidManifest.xml 
