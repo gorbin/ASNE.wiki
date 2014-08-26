@@ -1,30 +1,24 @@
 **boolean isConnected()**
 
-Метод, который возвращает true или false в зависимости от того подключена ли выбранная социальная сеть 
+Check if selected social network connected: true or false
 
 ***
 
 **void requestLogin()**
 
-Запрос логина с глобальным слушателем
-
-***
-
-**requestLogin(OnLoginCompleteListener onLoginCompleteListener)**
-
-Запрос логина с локальным слушателем
+Login to social network
 
 ***
 
 **logout()**
 
-Выход из выбранной социальной сети
+Logout from social network
 
 ***
 
 **getID()**
 
-Получение id социальной сети
+Get id of social network
  * 1 - Twitter
  * 2 - LinkedIn
  * 3 - Google Plus
@@ -35,178 +29,135 @@
 ***
 **AccessToken getAccessToken()**
 
-Метод, который возвращает [AccessToken](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/AccessToken.java), недоступно для GooglePlus
+Return [AccessToken](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/AccessToken.java) (exept GooglePlus)
 ***
 **requestAccessToken()**
 
-Запрос [AccessToken](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/AccessToken.java) с глобальным слушателем
+Get [AccessToken](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/AccessToken.java) of social network
 ***
-**requestAccessToken(OnRequestAccessTokenCompleteListener onRequestAccessTokenCompleteListener)**
 
-Запрос [AccessToken](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/AccessToken.java) с локальным слушателем
-***
 **requestCurrentPerson()**
 
-Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для текущего пользователя с глобальным слушателем
+Get [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) of current user
 ***
-**requestCurrentPerson(OnRequestSocialPersonCompleteListener onRequestSocialPersonCompleteListener)**
 
-Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для текущего пользователя с локальным слушателем
-***
 **requestSocialPerson(String userID)**
 
-Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для указанного пользователя с глобальным слушателем
+Get [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) of user by id
 ***
-**requestSocialPerson(String userID, OnRequestSocialPersonCompleteListener onRequestSocialPersonCompleteListener)**
 
-Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для указанного пользователя с локальным слушателем
-***
 **requestSocialPersons(String[] userID)**
 
-Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для указанного массива пользователей с глобальным слушателем
+Get array of [SocialPersons](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) by ids
 ***
-**requestSocialPersons(String[] userID, OnRequestSocialPersonsCompleteListener onRequestSocialPersonsCompleteListener)**
 
-Запрос [SocialPerson](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/persons/SocialPerson.java) для указанного массива пользователей с локальным слушателем
-***
 **requestDetailedSocialPerson(String userID)**
 
-Запрос [подробных данных](https://github.com/gorbin/ASNE/tree/master/library/src/main/java/com/androidsocialnetworks/lib/persons) для указанного пользователя с глобальным слушателем
+Get [detailed profile](https://github.com/gorbin/ASNE/tree/master/library/src/main/java/com/androidsocialnetworks/lib/persons) for user by id
 ***
-**requestDetailedSocialPerson(String userID, OnRequestDetailedSocialPersonCompleteListener onRequestDetailedSocialPersonCompleteListener)**
 
-Запрос [подробных данных](https://github.com/gorbin/ASNE/tree/master/library/src/main/java/com/androidsocialnetworks/lib/persons) для указанного пользователя с локальным слушателем
-***
 **requestDetailedCurrentPerson()**
 
-Запрос [подробных данных](https://github.com/gorbin/ASNE/tree/master/library/src/main/java/com/androidsocialnetworks/lib/persons) для текущего пользователя с глобальным слушателем
+Get [detailed profile](https://github.com/gorbin/ASNE/tree/master/library/src/main/java/com/androidsocialnetworks/lib/persons) for current user
 ***
-**requestDetailedCurrentPerson(OnRequestDetailedSocialPersonCompleteListener onRequestDetailedSocialPersonCompleteListener)**
 
-Запрос [подробных данных](https://github.com/gorbin/ASNE/tree/master/library/src/main/java/com/androidsocialnetworks/lib/persons) для текущего пользователя с локальным слушателем
-***
 **requestPostMessage(String message)**
 
-Постинг указанного сообщения с глобальным слушателем
+Post message to social network
 ***
-**requestPostMessage(String message, OnPostingCompleteListener onPostingCompleteListener)**
 
-Постинг указанного сообщения с локальным слушателем
-***
 **requestPostPhoto(File photo, String message)**
 
-Постинг указанного сообщения с фото с глобальным слушателем
+Post photo to social network
 ***
-**requestPostPhoto(File photo, String message, OnPostingCompleteListener onPostingCompleteListener)**
 
-Постинг указанного сообщения с фото с локальным слушателем
-***
 **requestPostDialog(Bundle bundle)**
 
-Вызов диалога для постинга сообщения с глобальным слушателем
+Get Share dialog of social network with(message, photo, link)
 ***
-**requestPostDialog(Bundle bundle, OnPostingCompleteListener onPostingCompleteListener)**
 
-Вызов диалога для постинга сообщения с локальным слушателем
-***
 **requestPostLink(Bundle bundle, String message)**
 
-Постинг указанного сообщения с ссылкой с глобальным слушателем
+Post link with message to social network
 ***
-**requestPostLink(Bundle bundle, String message, OnPostingCompleteListener onPostingCompleteListener)**
 
-Постинг указанного сообщения с ссылкой с локальным слушателем
-***
 **requestCheckIsFriend(String userID)**
 
-Проверка является ли указанный пользователь другом текущего пользователя с глобальным слушателем
-***
-**requestCheckIsFriend(String userID, OnCheckIsFriendCompleteListener onCheckIsFriendCompleteListener)**
-
-Проверка является ли указанный пользователь другом текущего пользователя с локальным слушателем
+Check if user by id is friend of current user
 ***
 **requestGetFriends()**
 
-Запрос на получения листа друзей пользователей с глобальным слушателем
+Get current user friendlist
 ***
-**requestGetFriends(OnRequestGetFriendsCompleteListener onRequestGetFriendsCompleteListener)**
 
-Запрос на получения листа друзей пользователей с локальным слушателем
-***
 **requestAddFriend(String userID)**
 
-Запрос на добавление друга по указанному id с глобальным слушателем
+Invite friend by id to current user
 ***
-**requestAddFriend(String userID, OnRequestAddFriendCompleteListener onRequestAddFriendCompleteListener)**
 
-Запрос на добавление друга по указанному id с локальным слушателем
-***
 **requestRemoveFriend(String userID)**
 
-Запрос на удаление друга по id с глобальным слушателем
+Remove friend by id from current user friends
 ***
- **requestRemoveFriend(String userID, OnRequestRemoveFriendCompleteListener onRequestRemoveFriendCompleteListener)**
-
-Запрос на удаление друга по id с локальным слушателем
-***
+ 
 **cancelAll()**
 
-Отмена всех запросов
+Cancel all requests
 ***
 **setOnLoginCompleteListener(OnLoginCompleteListener onLoginCompleteListener)**
 
-Подключение [OnLoginCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnLoginCompleteListener.java) слушателя
+Implement [OnLoginCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnLoginCompleteListener.java)
 ***
 **setOnRequestAccessTokenCompleteListener(OnRequestAccessTokenCompleteListener onRequestAccessTokenCompleteListener)**
 
-Подключение [OnRequestAccessTokenCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestAccessTokenCompleteListener.java) слушателя
+Implement [OnRequestAccessTokenCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestAccessTokenCompleteListener.java) 
 ***
 **setOnRequestCurrentPersonCompleteListener(OnRequestSocialPersonCompleteListener onRequestCurrentPersonCompleteListener)**
 
-Подключение [OnRequestSocialPersonCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestSocialPersonCompleteListener.java) слушателя
+Implement [OnRequestSocialPersonCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestSocialPersonCompleteListener.java) 
 ***
 **setOnRequestSocialPersonCompleteListener(OnRequestSocialPersonCompleteListener onRequestSocialPersonCompleteListener)**
 
-Подключение [OnRequestSocialPersonCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestSocialPersonCompleteListener.java) слушателя
+Implement [OnRequestSocialPersonCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestSocialPersonCompleteListener.java) 
 ***
 **setOnRequestDetailedSocialPersonCompleteListener(OnRequestDetailedSocialPersonCompleteListener onRequestDetailedSocialPersonCompleteListener)**
 
-Подключение [OnRequestDetailedSocialPersonCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestDetailedSocialPersonCompleteListener.java) слушателя
+Implement [OnRequestDetailedSocialPersonCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestDetailedSocialPersonCompleteListener.java) 
 ***
 **setOnRequestSocialPersonsCompleteListener(OnRequestSocialPersonsCompleteListener onRequestSocialPersonsCompleteListener)**
 
-Подключение [OnRequestSocialPersonsCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestSocialPersonsCompleteListener.java) слушателя
+Implement [OnRequestSocialPersonsCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestSocialPersonsCompleteListener.java) 
 ***
 **setOnCheckIsFriendListener(OnCheckIsFriendCompleteListener onCheckIsFriendListener)**
 
-Подключение [OnCheckIsFriendCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnCheckIsFriendCompleteListener.java) слушателя
+Implement [OnCheckIsFriendCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnCheckIsFriendCompleteListener.java) 
 ***
 
 **setOnPostingMessageCompleteListener(OnPostingCompleteListener onPostingCompleteListener)** 
 
-Подключение [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) слушателя
+Implement [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) 
 ***
 **setOnPostingPhotoCompleteListener(OnPostingCompleteListener onPostingCompleteListener)**
 
-Подключение [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) слушателя
+Implement [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) 
 ***
 **setOnPostingLinkCompleteListener(OnPostingCompleteListener onPostingCompleteListener)**
 
-Подключение [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) слушателя
+Implement [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) 
 ***
 **setOnPostingDialogCompleteListener(OnPostingCompleteListener onPostingCompleteListener)**
 
-Подключение [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) слушателя
+Implement [OnPostingCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnPostingCompleteListener.java) 
 ***
 **setOnRequestGetFriendsCompleteListener(OnRequestGetFriendsCompleteListener onRequestGetFriendsCompleteListener)**
 
-Подключение [OnRequestGetFriendsCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestGetFriendsCompleteListener.java) слушателя
+Implement [OnRequestGetFriendsCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestGetFriendsCompleteListener.java) 
 ***
 **setOnRequestAddFriendCompleteListener(OnRequestAddFriendCompleteListener onRequestAddFriendCompleteListener)**
 
-Подключение [OnRequestAddFriendCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestAddFriendCompleteListener.java) слушателя
+Implement [OnRequestAddFriendCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestAddFriendCompleteListener.java) 
 ***
 **setOnRequestRemoveFriendCompleteListener(OnRequestRemoveFriendCompleteListener onRequestRemoveFriendCompleteListener)**
 
-Подключение [OnRequestRemoveFriendCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestRemoveFriendCompleteListener.java) слушателя
+Implement [OnRequestRemoveFriendCompleteListener](https://github.com/gorbin/ASNE/blob/master/library/src/main/java/com/androidsocialnetworks/lib/listener/OnRequestRemoveFriendCompleteListener.java) 
 ***
