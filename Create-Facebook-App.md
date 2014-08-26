@@ -13,17 +13,17 @@
 
     </application>
     ```
-6. open **Settings**
+6. Open **Settings**
 7. Add your email
-8. Добавьте платформу выбрав **+ Add Platform**
-9. Выберите **Android**
-10. Введите наименование вашего пакета, который вы можете найти в вашем манифесте AndroidManifest.xml 
-11. Для получения hash ключа вы може воспользоваться 'keytool':
+8. Add platform **+ Add Platform**
+9. Choose **Android**
+10. Add your **package name** from your AndroidManifest.xml 
+11. For hash key use 'keytool':
     ```
     keytool -exportcert -alias <RELEASE_KEY_ALIAS> -keystore <RELEASE_KEY_PATH> | openssl sha1 -binary | openssl base64
     ```
 
-    Или использовав следующий код в вашем приложении
+    Or programmatically:
 
     ```java
     public void printHashKey() {
@@ -40,6 +40,6 @@
        }
        }
     ```
-12. Перейдите в **Status & Review** и запустите приложение, рядом с названием вашего приложения круг должен стать полностью зеленым
+12. Open **Status & Review** and start app
 
-Подробнее: [https://developers.facebook.com/docs/android/getting-started/](https://developers.facebook.com/docs/android/getting-started/)
+More detailed: [https://developers.facebook.com/docs/android/getting-started/](https://developers.facebook.com/docs/android/getting-started/)
