@@ -1,11 +1,11 @@
 ![enter image description here][1]
 
-Android Social Networks Extended
+ASNE
 =====================
-ASNE это расширение библиотеки [Android Social Networks][2] добавляющее множество новых возможностей. Она сохранила простоту использования и интеграции в ваши проекты! Интеграция социальных сетей никогда не была настолько проста.
+ASNE library created for simple integration of Social Networks. If you want to integrate your application with multiple social networks just choose ASNE modules and add them to your project. You just need to: add module, build SocialNetworkManager and configure your AndroidManiferst. 
+ASNE contains common interface for most popular social networks, but you can easily make module for another.
 
-Социальные сети:
-
+ASNE contains modules for social networks:
  - Twitter  
  - LinkedIn  
  - Facebook 
@@ -13,45 +13,41 @@ ASNE это расширение библиотеки [Android Social Networks][
  - Vkontakte 
  - Odnoklassniki
 
-Возможности
+Features
 -----------
-Библеотека охватывает [практически все необходимые запросы](https://github.com/gorbin/ASNE/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%B2-SocialNetwork) к социальным сетям
+ASNE got [almost all necessary requests](https://github.com/gorbin/ASNE/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%B2-SocialNetwork) to social networks
 
- - Подключение и вход в социальные сети
- - Настройка необходимых вам разрешений для социальных сетей
- - Получение Access Token
- - Получение профиля текущего пользователя
- - Получение профиля любого пользователя
- - Получение профилей массива пользователей
- - Детальная информация о пользователе
- - Отправка сообщений в ленту пользователя
- - Прикрепление изображений в ленту пользователя
- - Отправка ссылки в ленту пользователя
- - Вызов диалогового окна с предварительно составленным сообщением
- - Проверка является ли пользователь другом текущего пользователя
- - Запрос списка друзей
- - Добавление друга
- - Удаление друга
- - Любой необходимый вам запрос Вы можете отправить самостоятельно получив соответствующий объект
+ - Login
+ - Configure necessary permissions
+ - Get Access Token
+ - Get current person social profile
+ - Get social profile of user by id
+ - Get social profile for array of users 
+ - Get detailed user profile
+ - Share message
+ - Share photo
+ - Share link
+ - Request Share dialog with message/photo/link
+ - Check is user(by id) is friend of current
+ - Get list of Friends
+ - Adding friends by id
+ - Remove friend from friend list
+ 
 ![enter image description here][3]
 
-Демо
+Demo app
 ====
-[Ссылка на страницу загрузки версий демо приложения][4]
-
-[Прямая ссылка на загрузку последней версии демо][5]
+[Link for releases][4]
 
 <a href="https://play.google.com/store/apps/details?id=com.gorbin.androidsocialnetworksextended.asne">
   <img alt="Get it on Google Play"
        src="https://developer.android.com//images/brand/ru_generic_rgb_wo_60.png" />
 </a>
-Важные замечания
+
+Important
 =====================
-**Библиотека находится в стадии разработки, поэтому возможны ошибки - обращайтесь исправлю**
 
-**Библиотека не заботиться о состоянии вашего приложения и жизненого цикла, вы должны делать это сами!**
-
-**Если Вы используете Google Plus, добавьте этот код в вашу активити:**
+**If you want to use Google Plus, add this to your MainActivity:**
 ```java
 @Override
 protected void onActivityResult(int requestCode, int resultCode, Intent data) {
@@ -68,20 +64,22 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
     }
 ```
 
-**Ограничения Facebook**
+**Facebook Upgrades**
 
-Политика Facebook позволяет отправлять сообщения в ленту пользователя в обход диалога и получить день рождение или расположение только после одобрения приложения командой Facebook, поэтому чать функционала вам может быть не доступна, так как они все никак не одобрять мое приложение.
-Но есть выход - вы можете отправить мне ваш facebook id и я добавлю вас в качестве тестера, тогда вы сможете воспользоваться полным функционалом. email для связи: gorbin.e.o@gmail.com
+Facebook some permissions you can get only after Facebook submission, so my demo app wasn't submitted due low functionality. So if you want to use it with all functionality send me your facebook id and I add you as tester - this is easy way to to fully use demo app
+email: gorbin.e.o@gmail.com
 
-После последнего обновления API, Facebook отдает лишь список Ваших друзей использующих это же приложение - что приведет к пустому списку друзей, но если вы добавите меня в друзья, то увидите как минимум меня([профиль][6])
+Apps are no longer able to retrieve the full list of a user's friends (only those friends who have specifically authorized your app using the user_friends permission) but if you add me as friend you will see me in friendlist([profile][6])
 
-**Проблемы с LinkedIn**
-
-Иногда отваливается связь с LinkedIn сервером, но при этом при следующем запросе востанавливается - решаю данную проблему
-
-Лицензия
+Developed By
 =====================
-ASNE доступна по лицензии [MIT license](http://opensource.org/licenses/MIT):
+ASNE developed on the basis of ([Android Social Networks][2]) mostly redone and add new features(some features are pulled to Android Social Networks)
+
+Evgeny Gorbin - <gorbin.e.o@gmail.com>
+
+License
+=====================
+ASNE is made available under the MIT license: [MIT license](http://opensource.org/licenses/MIT):
 
 <pre>
 The MIT License (MIT)
