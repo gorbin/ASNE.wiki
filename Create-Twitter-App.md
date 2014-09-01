@@ -5,4 +5,4 @@
 4. Set Permissions
 ![Permissions](http://imgur.com/N43RSpZ.png)
 4. Open settings and use API Key и API Secret in ASNE
-![Keys](http://imgur.com/O8uTc1h.png)
+![Keys](http://imgur.com/vRtHl2c.png)
