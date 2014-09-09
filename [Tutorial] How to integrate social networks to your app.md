@@ -1,7 +1,9 @@
 ##Sources
-Source: https://github.com/gorbin/ASNETutorial
+[Source](https://github.com/gorbin/ASNETutorial)
 
-Zip: https://github.com/gorbin/ASNETutorial/archive/master.zip
+[Zip](https://github.com/gorbin/ASNETutorial/archive/master.zip)
+
+[Code project article](http://www.codeproject.com/Articles/815900/Android-social-network-integration)
 
 ##Introduction
 
