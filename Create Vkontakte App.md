@@ -11,7 +11,7 @@
     ```
 
     Removing all ":", you will get Fingerprint. 
-    or using VK SDK(asne-facebook)
+    or using VK SDK(asne-vk)
     
     ```java
     String[] fingerprints = VKUtil.getCertificateFingerprint(this, this.getPackageName()); 
