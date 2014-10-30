@@ -3,6 +3,7 @@
 3. [Add App](http://ok.ru/dk?st.cmd=appsInfoMyDevList)
 ![App settings](http://imgur.com/lplPJzV.png)
 4. Then you will get message to your email cntaining **APP_ID, APP_PUBLIC_KEY, APP_SECRET_KEY**
+4a. Fulfill "Список разрешённых redirect_uri" with "okauth://okXXXXXXXXXX"
 5. Add to AndroidManifest.xml 
     ```xml
     <activity
